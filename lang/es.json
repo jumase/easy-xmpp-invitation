@@ -1,0 +1,43 @@
+{
+  "chat": {
+    "title": "Invitación de {{name}}",
+    "heading": "{{name}} te ha invitado a chatear",
+    "button": "Añadir a {{name}} a mi lista de contactos",
+    "":""
+  },
+  "muc": {
+    "title": "Invitación a {{name}}",
+    "heading": "Te han invitado a {{name}}",
+    "button": "Unirme al grupo de chat {{name}}",
+    "":""
+  },
+  "register": {
+    "title": "Invitación a {{name}}",
+    "heading": "Te han invitado a crearte una cuenta en {{name}}",
+    "button": "Registrarme en {{name}}",
+    "":""
+  },
+  "create": {
+    "title": "Crear link XMPP",
+    "heading": "Crear un link XMPP",
+    "desc": "Úsalo para generar un enlace XMPP rápido y fácil de usar que podrás compartir con la gente. Ingresa o pega una URI XMPP o un JID aquí debajo para comenzar.",
+    "button": "Generar link",
+    "input": "JID o URI:",
+    "is_muc": "Es un grupo de chat",
+    "":""
+  },
+  "clients-heading": "Clientes XMPP",
+  "clients": "Necesitas instalar un cliente XMPP para acceder a la red XMPP.",
+  "recommend": "Aquí están los clientes más comunes para tu plataforma:",
+  "checkfulllist": "Consulta la <a href='https://xmpp.org/software/clients/'>lista completa</a> de clientes XMPP para otras plataformas y dispositivos.",
+  "xmppis": "XMPP es una mensajería instantánea que no depende de un único proveedor, en la cual una gran diversidad de clientes y servidores te permiten participar.",
+  "action-copy": "Copiar al portapapeles",
+  "copy-success": "¡Copiado!",
+  "copy-failure": "Fallo al copiar al portapapeles",
+  "qrcode-button": "Escanea con otro dispositivo",
+  "footer": {
+    "imprint": "Aviso legal",
+    "termsOfService": "Términos del servicio"
+  },
+  "":""
+}
